@@ -25,8 +25,21 @@ public class ArrayUtils {
         return sb.toString();
     }
 
+
     public static <T> void print2DArray(T[][] array) {
         for (T[] row : array) {
+            System.out.println(Arrays.toString(row));
+        }
+    }
+
+
+    public static void printArray(int[] array) {
+        System.out.println(Arrays.toString(array));
+    }
+
+    public static void print2DArray(int[][] array) {
+
+        for (int[] row : array) {
             System.out.println(Arrays.toString(row));
         }
     }
